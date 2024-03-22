@@ -1,0 +1,8 @@
+site_name: APIShield Nexus
+site_description: API inventory, configuration assurance and OWASP-aligned checks
+nav:
+  - Home: README.md
+  - Architecture: docs/architecture.md
+  - Threat model: docs/threat-model.md
+  - CLI: docs/cli-guide.md
+  - Deployment: docs/deployment.md
