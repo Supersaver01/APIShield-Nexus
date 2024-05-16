@@ -1,0 +1,41 @@
+[
+  {
+    "id": "demo-asset-001",
+    "type": "application_security",
+    "name": "Synthetic APIShield Nexus asset",
+    "attributes": {
+      "auth_required": false,
+      "rate_limit": false,
+      "cors_wildcard": true,
+      "schema_validation": false,
+      "sensitive_data_exposed": true,
+      "tls_enabled": false,
+      "debug_mode": true,
+      "pagination_limit": 1001,
+      "idempotency": false,
+      "versioning": false,
+      "audit_logging": false,
+      "jwt_alg_none": true,
+      "owner": "platform-team"
+    }
+  },
+  {
+    "id": "demo-asset-002",
+    "type": "reference",
+    "name": "Hardened reference asset",
+    "attributes": {
+      "auth_required": true,
+      "rate_limit": true,
+      "cors_wildcard": false,
+      "schema_validation": true,
+      "sensitive_data_exposed": false,
+      "tls_enabled": true,
+      "debug_mode": false,
+      "pagination_limit": 999,
+      "idempotency": true,
+      "versioning": true,
+      "audit_logging": true,
+      "jwt_alg_none": false
+    }
+  }
+]
